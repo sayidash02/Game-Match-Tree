@@ -1,0 +1,39 @@
+Cara Main Permen Gebetan
+Yo! Selamat datang di "Permen Gebetan", game cocokin kotak yang simpel tapi bikin nagih. Yuk, kita bedah cara mainnya biar kamu bisa langsung jadi jagoan!
+
+
+Misi Kamu Gampang Banget
+Intinya cuma satu:
+-Dapetin skor minimal 5000 poin.
+-Waktunya cuma 2 menit (120 detik)!
+Kalau target skor kekejar sebelum waktu habis, kamu menang! Kalau waktunya keburu abis, yaaah... coba lagi, jangan nangis, hehe.
+
+Kenalan Sama Layar Game-nya
+Pas main, lihat sekeliling layar, ada info-info penting nih:
+-Di Atas: Ada Skor kamu sekarang, sisa Waktu, sama High Score (skor paling dewa yang pernah ada).
+-Di Tengah: Nah, ini "medan perang" kamu, papan 8x8 penuh kotak warna-warni.
+-Di Bawah: Ada bar buat Power-Up sama tombol buat ngeluarin jurus pamungkasnya.
+
+Gimana Cara Mainnya?
+1.Geser-Geser Kotak
+ -Lihat kotak yang mau digeser? Klik kotak itu, terus klik temennya yang ada persis di sampingnya (kiri, kanan, atas, bawah). Ingat, nyerong itu nggak bisa, ya!
+ -Kotaknya cuma bakal tukeran tempat kalau hasil tukerannya itu langsung bikin barisan 3 kotak (atau lebih) sewarna. Kalau nggak, mereka bakal balik lagi ke tempatnya, malu-malu gitu.
+
+2.Ngumpulin Poin
+-Tiap kotak yang pecah, kamu dapet 10 poin. Gampang, kan?
+-Kadang-kadang, pas kotak pecah, kotak di atasnya turun dan ikutan bikin barisan baru. Nah, itu namanya "Reaksi Berantai". Kalau dapet ini, skor kamu bisa naik cepet banget tanpa ngapa-ngapain!
+
+Jurus Pamungkas: Power-Up BOM!
+Ini nih yang paling seru!
+-Gimana Cara Dapetinnya? Terus aja main dan kumpulin skor. Setiap skor kamu nyampe kelipatan 1500 poin, kamu bakal dapet 1 "BOM!". Nanti bar di bawah bakal penuh dan teriak, "POWER-UP SIAP!".
+-Cara Pakainya? Tinggal pencet aja tombol "BOM! (x)" di bawah. Angka x itu nunjukkin sisa jurus kamu.
+-Efeknya Apa? BOOM! Semua kotak di papan langsung musnah! Kamu bakal dapet papan baru yang fresh plus bonus skor yang lumayan banget.
+
+Kalau Udahan Gimana?
+-Pas waktu abis, game-nya selesai.
+-Nanti dikasih tau deh kamu menang apa kalah.
+-Kalau skor kamu lebih tinggi dari High Score sebelumnya, selamat! Nama kamu bakal terukir dalam sejarah (setidaknya sampai ada yang ngalahin lagi, hehe).
+
+Trik Jitu Biar Cepet Jago
+1.Main Kalem: Jangan asal geser. Lihat-lihat dulu, cari potensi barisan yang paling oke.
+2.Fokus ke Bawah: Coba deh pecahin kotak di barisan bawah. Biasanya ini mancing "Reaksi Berantai" lebih gampang.
